@@ -56,6 +56,8 @@ pwd
 
 위 명령어를 사용하면 홈 디렉터리 안에 `projects/week02` 폴더를 만들고 해당 폴더로 이동할 수 있습니다.
 
+<img width="931" height="489" alt="image" src="https://github.com/user-attachments/assets/dcf1409b-603c-494c-b32c-a78bc4c2c800" />
+
 ---
 
 ## 3. 파일 생성과 관리
@@ -151,6 +153,8 @@ ping 192.168.0.25
 ```
 
 IP 주소는 예시이므로 실제 Raspberry Pi의 IP 주소를 입력해야 합니다.
+
+<img width="897" height="508" alt="image" src="https://github.com/user-attachments/assets/c56c64ea-4d7f-4664-855a-0a931e8d8a90" />
 
 ---
 
@@ -465,6 +469,8 @@ git remote -v
 `connection refused` 오류가 발생하면 SSH 서비스와 포트를 확인합니다.
 
 Python 패키지 오류가 발생하면 가상환경이 활성화되었는지와 선택된 Python 경로를 확인합니다.
+
+<img width="928" height="510" alt="image" src="https://github.com/user-attachments/assets/82ef7deb-90c0-4700-a8ec-16d7c8491869" />
 
 ---
 
