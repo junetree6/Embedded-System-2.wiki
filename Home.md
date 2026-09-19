@@ -16,6 +16,8 @@ Raspberry Pi를 개발할 때는 모니터와 키보드를 직접 연결하는 �
 
 원격 개발 환경을 사용하면 Raspberry Pi를 이동하지 않고도 여러 장치를 관리할 수 있으며, 실제 하드웨어가 연결된 Raspberry Pi에서 프로그램을 실행할 수 있습니다.
 
+<img width="937" height="493" alt="image" src="https://github.com/user-attachments/assets/ee37ff27-272a-48e2-94ec-51018575f9ae" />
+
 ---
 
 ## 2. Linux 파일 시스템과 경로
@@ -194,6 +196,8 @@ ss -ltnp | grep :22
 
 SSH 연결이 되지 않는 경우에는 전원, 같은 네트워크 연결 여부, IP 주소, SSH 서비스 상태를 순서대로 확인해야 합니다.
 
+<img width="912" height="486" alt="image" src="https://github.com/user-attachments/assets/93b5015f-85d1-451f-a0f9-ff08951f08cd" />
+
 ---
 
 ## 7. SSH 별칭과 파일 전송
@@ -263,6 +267,8 @@ which python3
 
 VS Code 창은 노트북에 표시되지만, Remote-SSH로 연 폴더의 파일과 터미널 명령은 Raspberry Pi에서 실행됩니다.
 
+<img width="935" height="514" alt="image" src="https://github.com/user-attachments/assets/87d78ce7-35e2-47e5-aed9-26cc984992d0" />
+
 ---
 
 ## 9. Python 가상환경
@@ -312,6 +318,8 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+<img width="937" height="511" alt="image" src="https://github.com/user-attachments/assets/423e757f-c600-48b1-8dc3-cbf821b221d1" />
 
 ---
 
@@ -375,6 +383,8 @@ git pull
 ```
 
 푸시가 완료되면 GitHub 웹 페이지에서 커밋 ID와 파일 목록이 정상적으로 반영되었는지 확인합니다.
+
+<img width="912" height="497" alt="image" src="https://github.com/user-attachments/assets/37e98f4f-78c1-4c59-89a5-3f05beb844e9" />
 
 ---
 
