@@ -471,22 +471,3 @@ git remote -v
 Python 패키지 오류가 발생하면 가상환경이 활성화되었는지와 선택된 Python 경로를 확인합니다.
 
 <img width="928" height="510" alt="image" src="https://github.com/user-attachments/assets/82ef7deb-90c0-4700-a8ec-16d7c8491869" />
-
----
-
-## 13. 2주차 실습 정리
-
-이번 주차에는 노트북에서 Raspberry Pi에 SSH로 접속하고, VS Code Remote-SSH를 사용하여 원격으로 프로젝트를 개발하는 방법을 학습했습니다.
-
-또한 Python 가상환경을 이용해 프로젝트별 실행 환경을 분리하고, Git과 GitHub로 코드와 변경 이력을 관리하는 방법을 익혔습니다.
-
-### 확인할 내용
-
-* SSH 접속 후 `hostname`이 Raspberry Pi의 장치 이름으로 표시되는지 확인
-* VS Code가 Remote-SSH로 Raspberry Pi에 연결되어 있는지 확인
-* 프로젝트 폴더와 Python 실행 위치가 Raspberry Pi인지 확인
-* 가상환경이 활성화되고 올바른 Python 경로가 선택되었는지 확인
-* `requirements.txt`, `README.md`, `.gitignore`가 작성되었는지 확인
-* GitHub에 커밋과 파일이 정상적으로 푸시되었는지 확인
-
-원격 개발의 핵심은 노트북의 화면을 사용하는 것이 아니라, Raspberry Pi의 파일과 Python, 하드웨어 실행 환경을 재현 가능한 절차로 관리하는 것입니다.
